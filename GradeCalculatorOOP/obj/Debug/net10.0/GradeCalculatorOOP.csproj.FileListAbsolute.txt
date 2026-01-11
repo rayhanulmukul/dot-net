@@ -1,0 +1,15 @@
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/obj/Debug/net10.0/GradeCalculatorOOP.GeneratedMSBuildEditorConfig.editorconfig
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/obj/Debug/net10.0/GradeCalculatorOOP.AssemblyInfoInputs.cache
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/obj/Debug/net10.0/GradeCalculatorOOP.AssemblyInfo.cs
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/obj/Debug/net10.0/GradeCalculatorOOP.csproj.CoreCompileInputs.cache
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/obj/Debug/net10.0/GradeCalculatorOOP.sourcelink.json
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/bin/Debug/net10.0/GradeCalculatorOOP
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/bin/Debug/net10.0/GradeCalculatorOOP.deps.json
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/bin/Debug/net10.0/GradeCalculatorOOP.runtimeconfig.json
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/bin/Debug/net10.0/GradeCalculatorOOP.dll
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/bin/Debug/net10.0/GradeCalculatorOOP.pdb
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/obj/Debug/net10.0/GradeCalculatorOOP.dll
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/obj/Debug/net10.0/refint/GradeCalculatorOOP.dll
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/obj/Debug/net10.0/GradeCalculatorOOP.pdb
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/obj/Debug/net10.0/GradeCalculatorOOP.genruntimeconfig.cache
+/home/tesla/Documents/Github/dot-net/GradeCalculatorOOP/obj/Debug/net10.0/ref/GradeCalculatorOOP.dll

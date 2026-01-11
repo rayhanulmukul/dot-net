@@ -1,0 +1,15 @@
+/home/tesla/Documents/Github/dot-net/RideSharingApp/bin/Debug/net10.0/RideSharingApp
+/home/tesla/Documents/Github/dot-net/RideSharingApp/bin/Debug/net10.0/RideSharingApp.deps.json
+/home/tesla/Documents/Github/dot-net/RideSharingApp/bin/Debug/net10.0/RideSharingApp.runtimeconfig.json
+/home/tesla/Documents/Github/dot-net/RideSharingApp/bin/Debug/net10.0/RideSharingApp.dll
+/home/tesla/Documents/Github/dot-net/RideSharingApp/bin/Debug/net10.0/RideSharingApp.pdb
+/home/tesla/Documents/Github/dot-net/RideSharingApp/obj/Debug/net10.0/RideSharingApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/tesla/Documents/Github/dot-net/RideSharingApp/obj/Debug/net10.0/RideSharingApp.AssemblyInfoInputs.cache
+/home/tesla/Documents/Github/dot-net/RideSharingApp/obj/Debug/net10.0/RideSharingApp.AssemblyInfo.cs
+/home/tesla/Documents/Github/dot-net/RideSharingApp/obj/Debug/net10.0/RideSharingApp.csproj.CoreCompileInputs.cache
+/home/tesla/Documents/Github/dot-net/RideSharingApp/obj/Debug/net10.0/RideSharingApp.sourcelink.json
+/home/tesla/Documents/Github/dot-net/RideSharingApp/obj/Debug/net10.0/RideSharingApp.dll
+/home/tesla/Documents/Github/dot-net/RideSharingApp/obj/Debug/net10.0/refint/RideSharingApp.dll
+/home/tesla/Documents/Github/dot-net/RideSharingApp/obj/Debug/net10.0/RideSharingApp.pdb
+/home/tesla/Documents/Github/dot-net/RideSharingApp/obj/Debug/net10.0/RideSharingApp.genruntimeconfig.cache
+/home/tesla/Documents/Github/dot-net/RideSharingApp/obj/Debug/net10.0/ref/RideSharingApp.dll

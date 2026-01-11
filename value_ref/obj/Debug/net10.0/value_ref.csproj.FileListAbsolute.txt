@@ -1,0 +1,15 @@
+/home/tesla/Documents/Github/dot-net/value_ref/obj/Debug/net10.0/value_ref.GeneratedMSBuildEditorConfig.editorconfig
+/home/tesla/Documents/Github/dot-net/value_ref/obj/Debug/net10.0/value_ref.AssemblyInfoInputs.cache
+/home/tesla/Documents/Github/dot-net/value_ref/obj/Debug/net10.0/value_ref.AssemblyInfo.cs
+/home/tesla/Documents/Github/dot-net/value_ref/obj/Debug/net10.0/value_ref.csproj.CoreCompileInputs.cache
+/home/tesla/Documents/Github/dot-net/value_ref/obj/Debug/net10.0/value_ref.sourcelink.json
+/home/tesla/Documents/Github/dot-net/value_ref/bin/Debug/net10.0/value_ref
+/home/tesla/Documents/Github/dot-net/value_ref/bin/Debug/net10.0/value_ref.deps.json
+/home/tesla/Documents/Github/dot-net/value_ref/bin/Debug/net10.0/value_ref.runtimeconfig.json
+/home/tesla/Documents/Github/dot-net/value_ref/bin/Debug/net10.0/value_ref.dll
+/home/tesla/Documents/Github/dot-net/value_ref/bin/Debug/net10.0/value_ref.pdb
+/home/tesla/Documents/Github/dot-net/value_ref/obj/Debug/net10.0/value_ref.dll
+/home/tesla/Documents/Github/dot-net/value_ref/obj/Debug/net10.0/refint/value_ref.dll
+/home/tesla/Documents/Github/dot-net/value_ref/obj/Debug/net10.0/value_ref.pdb
+/home/tesla/Documents/Github/dot-net/value_ref/obj/Debug/net10.0/value_ref.genruntimeconfig.cache
+/home/tesla/Documents/Github/dot-net/value_ref/obj/Debug/net10.0/ref/value_ref.dll

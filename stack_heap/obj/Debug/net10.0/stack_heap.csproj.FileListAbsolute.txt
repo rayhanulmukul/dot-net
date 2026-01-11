@@ -1,0 +1,15 @@
+/home/tesla/Documents/Github/dot-net/stack_heap/obj/Debug/net10.0/stack_heap.GeneratedMSBuildEditorConfig.editorconfig
+/home/tesla/Documents/Github/dot-net/stack_heap/obj/Debug/net10.0/stack_heap.AssemblyInfoInputs.cache
+/home/tesla/Documents/Github/dot-net/stack_heap/obj/Debug/net10.0/stack_heap.AssemblyInfo.cs
+/home/tesla/Documents/Github/dot-net/stack_heap/obj/Debug/net10.0/stack_heap.csproj.CoreCompileInputs.cache
+/home/tesla/Documents/Github/dot-net/stack_heap/obj/Debug/net10.0/stack_heap.sourcelink.json
+/home/tesla/Documents/Github/dot-net/stack_heap/bin/Debug/net10.0/stack_heap
+/home/tesla/Documents/Github/dot-net/stack_heap/bin/Debug/net10.0/stack_heap.deps.json
+/home/tesla/Documents/Github/dot-net/stack_heap/bin/Debug/net10.0/stack_heap.runtimeconfig.json
+/home/tesla/Documents/Github/dot-net/stack_heap/bin/Debug/net10.0/stack_heap.dll
+/home/tesla/Documents/Github/dot-net/stack_heap/bin/Debug/net10.0/stack_heap.pdb
+/home/tesla/Documents/Github/dot-net/stack_heap/obj/Debug/net10.0/stack_heap.dll
+/home/tesla/Documents/Github/dot-net/stack_heap/obj/Debug/net10.0/refint/stack_heap.dll
+/home/tesla/Documents/Github/dot-net/stack_heap/obj/Debug/net10.0/stack_heap.pdb
+/home/tesla/Documents/Github/dot-net/stack_heap/obj/Debug/net10.0/stack_heap.genruntimeconfig.cache
+/home/tesla/Documents/Github/dot-net/stack_heap/obj/Debug/net10.0/ref/stack_heap.dll

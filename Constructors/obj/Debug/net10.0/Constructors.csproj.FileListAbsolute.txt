@@ -1,0 +1,15 @@
+/home/tesla/Documents/Github/dot-net/Constructors/bin/Debug/net10.0/Constructors
+/home/tesla/Documents/Github/dot-net/Constructors/bin/Debug/net10.0/Constructors.deps.json
+/home/tesla/Documents/Github/dot-net/Constructors/bin/Debug/net10.0/Constructors.runtimeconfig.json
+/home/tesla/Documents/Github/dot-net/Constructors/bin/Debug/net10.0/Constructors.dll
+/home/tesla/Documents/Github/dot-net/Constructors/bin/Debug/net10.0/Constructors.pdb
+/home/tesla/Documents/Github/dot-net/Constructors/obj/Debug/net10.0/Constructors.GeneratedMSBuildEditorConfig.editorconfig
+/home/tesla/Documents/Github/dot-net/Constructors/obj/Debug/net10.0/Constructors.AssemblyInfoInputs.cache
+/home/tesla/Documents/Github/dot-net/Constructors/obj/Debug/net10.0/Constructors.AssemblyInfo.cs
+/home/tesla/Documents/Github/dot-net/Constructors/obj/Debug/net10.0/Constructors.csproj.CoreCompileInputs.cache
+/home/tesla/Documents/Github/dot-net/Constructors/obj/Debug/net10.0/Constructors.sourcelink.json
+/home/tesla/Documents/Github/dot-net/Constructors/obj/Debug/net10.0/Constructors.dll
+/home/tesla/Documents/Github/dot-net/Constructors/obj/Debug/net10.0/refint/Constructors.dll
+/home/tesla/Documents/Github/dot-net/Constructors/obj/Debug/net10.0/Constructors.pdb
+/home/tesla/Documents/Github/dot-net/Constructors/obj/Debug/net10.0/Constructors.genruntimeconfig.cache
+/home/tesla/Documents/Github/dot-net/Constructors/obj/Debug/net10.0/ref/Constructors.dll

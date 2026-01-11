@@ -1,0 +1,5 @@
+/home/tesla/Documents/Github/dot-net/garbage_collector/obj/Debug/net10.0/garbage_collector.GeneratedMSBuildEditorConfig.editorconfig
+/home/tesla/Documents/Github/dot-net/garbage_collector/obj/Debug/net10.0/garbage_collector.AssemblyInfoInputs.cache
+/home/tesla/Documents/Github/dot-net/garbage_collector/obj/Debug/net10.0/garbage_collector.AssemblyInfo.cs
+/home/tesla/Documents/Github/dot-net/garbage_collector/obj/Debug/net10.0/garbage_collector.csproj.CoreCompileInputs.cache
+/home/tesla/Documents/Github/dot-net/garbage_collector/obj/Debug/net10.0/garbage_collector.sourcelink.json

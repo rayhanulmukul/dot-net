@@ -1,0 +1,60 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GradeCalculator", "GradeCalculator\GradeCalculator.csproj", "{DCCDD983-C00D-84B0-3628-38D7B92A6232}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "stack_heap", "stack_heap\stack_heap.csproj", "{FDFFE367-0FEC-507F-8160-115297AB4638}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "namespaces", "namespaces\namespaces.csproj", "{71D592E2-AE4A-A465-8AE6-96F8040C14AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GradeCalculatorOOP", "GradeCalculatorOOP\GradeCalculatorOOP.csproj", "{E9F43AE2-E2B0-EBD2-5FDC-EC2B568A2938}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Constructors", "Constructors\Constructors.csproj", "{B6454F68-4645-94F7-FB0C-EE88F3986676}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "garbage_collector", "garbage_collector\garbage_collector.csproj", "{FEA22AEC-5725-496F-27FB-6F5A30A3F5B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "value_ref", "value_ref\value_ref.csproj", "{5867A82A-9C0B-EA88-9A3F-9AEFDE044C33}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCCDD983-C00D-84B0-3628-38D7B92A6232}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCCDD983-C00D-84B0-3628-38D7B92A6232}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCCDD983-C00D-84B0-3628-38D7B92A6232}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCCDD983-C00D-84B0-3628-38D7B92A6232}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FDFFE367-0FEC-507F-8160-115297AB4638}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDFFE367-0FEC-507F-8160-115297AB4638}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDFFE367-0FEC-507F-8160-115297AB4638}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDFFE367-0FEC-507F-8160-115297AB4638}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71D592E2-AE4A-A465-8AE6-96F8040C14AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71D592E2-AE4A-A465-8AE6-96F8040C14AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71D592E2-AE4A-A465-8AE6-96F8040C14AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71D592E2-AE4A-A465-8AE6-96F8040C14AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E9F43AE2-E2B0-EBD2-5FDC-EC2B568A2938}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9F43AE2-E2B0-EBD2-5FDC-EC2B568A2938}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9F43AE2-E2B0-EBD2-5FDC-EC2B568A2938}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9F43AE2-E2B0-EBD2-5FDC-EC2B568A2938}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6454F68-4645-94F7-FB0C-EE88F3986676}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6454F68-4645-94F7-FB0C-EE88F3986676}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6454F68-4645-94F7-FB0C-EE88F3986676}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6454F68-4645-94F7-FB0C-EE88F3986676}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FEA22AEC-5725-496F-27FB-6F5A30A3F5B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEA22AEC-5725-496F-27FB-6F5A30A3F5B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEA22AEC-5725-496F-27FB-6F5A30A3F5B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEA22AEC-5725-496F-27FB-6F5A30A3F5B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5867A82A-9C0B-EA88-9A3F-9AEFDE044C33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5867A82A-9C0B-EA88-9A3F-9AEFDE044C33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5867A82A-9C0B-EA88-9A3F-9AEFDE044C33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5867A82A-9C0B-EA88-9A3F-9AEFDE044C33}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B4141B45-2E90-49A5-8D1A-B6D575AF5260}
+	EndGlobalSection
+EndGlobal

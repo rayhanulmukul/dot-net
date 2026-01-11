@@ -1,0 +1,15 @@
+/home/tesla/Documents/Github/dot-net/namespaces/bin/Debug/net10.0/namespaces
+/home/tesla/Documents/Github/dot-net/namespaces/bin/Debug/net10.0/namespaces.deps.json
+/home/tesla/Documents/Github/dot-net/namespaces/bin/Debug/net10.0/namespaces.runtimeconfig.json
+/home/tesla/Documents/Github/dot-net/namespaces/bin/Debug/net10.0/namespaces.dll
+/home/tesla/Documents/Github/dot-net/namespaces/bin/Debug/net10.0/namespaces.pdb
+/home/tesla/Documents/Github/dot-net/namespaces/obj/Debug/net10.0/namespaces.GeneratedMSBuildEditorConfig.editorconfig
+/home/tesla/Documents/Github/dot-net/namespaces/obj/Debug/net10.0/namespaces.AssemblyInfoInputs.cache
+/home/tesla/Documents/Github/dot-net/namespaces/obj/Debug/net10.0/namespaces.AssemblyInfo.cs
+/home/tesla/Documents/Github/dot-net/namespaces/obj/Debug/net10.0/namespaces.csproj.CoreCompileInputs.cache
+/home/tesla/Documents/Github/dot-net/namespaces/obj/Debug/net10.0/namespaces.sourcelink.json
+/home/tesla/Documents/Github/dot-net/namespaces/obj/Debug/net10.0/namespaces.dll
+/home/tesla/Documents/Github/dot-net/namespaces/obj/Debug/net10.0/refint/namespaces.dll
+/home/tesla/Documents/Github/dot-net/namespaces/obj/Debug/net10.0/namespaces.pdb
+/home/tesla/Documents/Github/dot-net/namespaces/obj/Debug/net10.0/namespaces.genruntimeconfig.cache
+/home/tesla/Documents/Github/dot-net/namespaces/obj/Debug/net10.0/ref/namespaces.dll
