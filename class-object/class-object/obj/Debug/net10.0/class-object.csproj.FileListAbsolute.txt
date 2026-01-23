@@ -1,0 +1,15 @@
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\bin\Debug\net10.0\class-object.exe
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\bin\Debug\net10.0\class-object.deps.json
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\bin\Debug\net10.0\class-object.runtimeconfig.json
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\bin\Debug\net10.0\class-object.dll
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\bin\Debug\net10.0\class-object.pdb
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\obj\Debug\net10.0\class-object.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\obj\Debug\net10.0\class-object.AssemblyInfoInputs.cache
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\obj\Debug\net10.0\class-object.AssemblyInfo.cs
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\obj\Debug\net10.0\class-object.csproj.CoreCompileInputs.cache
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\obj\Debug\net10.0\class-object.sourcelink.json
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\obj\Debug\net10.0\class-object.dll
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\obj\Debug\net10.0\refint\class-object.dll
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\obj\Debug\net10.0\class-object.pdb
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\obj\Debug\net10.0\class-object.genruntimeconfig.cache
+C:\Users\Gryffindor\Documents\dot-net\class-object\class-object\obj\Debug\net10.0\ref\class-object.dll

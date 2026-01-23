@@ -1,0 +1,15 @@
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\bin\Debug\net10.0\HelloWorld.exe
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\bin\Debug\net10.0\HelloWorld.deps.json
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\bin\Debug\net10.0\HelloWorld.runtimeconfig.json
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\bin\Debug\net10.0\HelloWorld.dll
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\bin\Debug\net10.0\HelloWorld.pdb
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\obj\Debug\net10.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\obj\Debug\net10.0\HelloWorld.AssemblyInfoInputs.cache
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\obj\Debug\net10.0\HelloWorld.AssemblyInfo.cs
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\obj\Debug\net10.0\HelloWorld.csproj.CoreCompileInputs.cache
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\obj\Debug\net10.0\HelloWorld.sourcelink.json
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\obj\Debug\net10.0\HelloWorld.dll
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\obj\Debug\net10.0\refint\HelloWorld.dll
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\obj\Debug\net10.0\HelloWorld.pdb
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\obj\Debug\net10.0\HelloWorld.genruntimeconfig.cache
+C:\Users\Gryffindor\Documents\dot-net\HelloWorld\HelloWorld\obj\Debug\net10.0\ref\HelloWorld.dll
